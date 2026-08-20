@@ -67,8 +67,8 @@ No installation needed — test job descriptions, rank sample resumes, or upload
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/pratikmalik/ResumeRanking.git
-cd ResumeRanking
+git clone https://github.com/pratikmalik/Resume_Ranking-System.git
+cd Resume_Ranking-System
 ```
 
 ### 2. Install Dependencies
@@ -93,7 +93,7 @@ Open your browser at **http://localhost:8501**
 
 The repository is configured for one-click deployment on Streamlit Community Cloud:
 
-- **GitHub Repository:** `pratikmalik/ResumeRanking`
+- **GitHub Repository:** `pratikmalik/Resume_Ranking-System`
 - **Main Branch:** `main`
 - **Main File:** `app.py`
 - **Live URL:** `https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/`
@@ -103,7 +103,7 @@ The repository is configured for one-click deployment on Streamlit Community Clo
 ## 🗂️ Project Structure
 
 ```
-ResumeRanking/
+Resume_Ranking-System/
 │
 ├── app.py                     # Streamlit application (main entry point)
 ├── requirements.txt           # Python dependencies + spaCy model wheel
