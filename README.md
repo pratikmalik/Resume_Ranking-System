@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://resumeranking-system.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.32%2B-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-3.8-09A3D5?style=flat-square&logo=spacy&logoColor=white)
@@ -11,9 +11,9 @@
 
 **An AI-powered resume screening tool that ranks candidate resumes against job descriptions using NLP, TF-IDF similarity, and a 250+ skill taxonomy.**
 
-🌐 **Live Web App:** [https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/](https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/)
+🌐 **Live Web App:** [https://resumeranking-system.streamlit.app/](https://resumeranking-system.streamlit.app/)
 
-[🌐 Live Demo](https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/) · [🚀 Quick Start](#-quick-start) · [🧠 How It Works](#-how-the-ranking-algorithm-works) · [📋 Project Metadata](#-project-metadata)
+[🌐 Live Demo](https://resumeranking-system.streamlit.app/) · [🚀 Quick Start](#-quick-start) · [🧠 How It Works](#-how-the-ranking-algorithm-works) · [📋 Project Metadata](#-project-metadata)
 
 </div>
 
@@ -23,7 +23,7 @@
 
 The application is deployed on Streamlit Community Cloud:
 
-🔗 **[https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/](https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/)**
+🔗 **[https://resumeranking-system.streamlit.app/](https://resumeranking-system.streamlit.app/)**
 
 No installation needed — test job descriptions, rank sample resumes, or upload your own PDF/DOCX resumes directly in your browser.
 
@@ -96,7 +96,7 @@ The repository is configured for one-click deployment on Streamlit Community Clo
 - **GitHub Repository:** `pratikmalik/Resume_Ranking-System`
 - **Main Branch:** `main`
 - **Main File:** `app.py`
-- **Live URL:** `https://resumeranking-fka9kr5vyy5v3uylnmatoi.streamlit.app/`
+- **Live URL:** `https://resumeranking-system.streamlit.app/`
 
 ---
 
